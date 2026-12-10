@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://plantonetree.eco/sitemap.xml
