@@ -70,7 +70,7 @@ p{margin:0 0 1em}
 .topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:16px}
 .topbar a{color:var(--lime);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:6px}
 .tb-links{display:flex;gap:18px;flex-wrap:wrap}
-@media (max-width:620px){.topbar .wrap>span:first-child{display:none}.topbar .wrap{justify-content:center}}
+@media (max-width:900px){.topbar .wrap>span:first-child{display:none}.topbar .wrap{justify-content:center}}
 header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
@@ -843,6 +843,7 @@ document.getElementById('lb-next').onclick=()=>{if(cur.length){k=(k+1)%cur.lengt
 document.getElementById('lb-prev').onclick=()=>{if(cur.length){k=(k-1+cur.length)%cur.length;show()}};
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')document.getElementById('lb-next').click();if(e.key==='ArrowLeft')document.getElementById('lb-prev').click()});
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>40)document.getElementById(d<0?'lb-next':'lb-prev').click()},{passive:true});
 watch(document);
 /* background video: picks a small file for phones and slow connections, starts loading at once */
 const v=document.getElementById('hero-video');
