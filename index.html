@@ -301,17 +301,17 @@ dialog.lb::backdrop{background:rgba(10,20,14,.88)}
 <body>
 <div id="pot-loader" role="status" aria-label="Loading Plant One Tree">
 <style>
-#pot-loader{position:fixed;inset:0;z-index:9999;background:#F7F5EC;display:grid;place-items:center;transition:opacity .5s ease,visibility .5s}
+#pot-loader{position:fixed;inset:0;z-index:9999;background:#F7F5EC;display:grid;place-items:center;transition:opacity 0.7s ease,visibility .5s}
 #pot-loader.done{opacity:0;visibility:hidden}
 #pot-loader svg{width:min(220px,46vw);height:auto;overflow:visible}
-#pot-loader .lt{font:900 13px/1 'Archivo',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;fill:#1F3A2B;opacity:0;animation:pl-fade .5s 1.5s forwards}
-#pot-loader .arc{fill:none;stroke:#CDDE68;stroke-width:7;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:pl-draw 1.6s .1s cubic-bezier(.6,0,.2,1) forwards}
-#pot-loader .seed{transform-box:fill-box;transform-origin:center;animation:pl-drop .45s cubic-bezier(.5,0,1,1) forwards, pl-shrink .3s .55s forwards}
-#pot-loader .stem{fill:none;stroke:#7C5E43;stroke-width:6;stroke-linecap:round;stroke-dasharray:70;stroke-dashoffset:70;animation:pl-draw .55s .55s ease-out forwards}
-#pot-loader .lf{transform-box:fill-box;transform:scale(0);animation:pl-pop .35s ease-out forwards}
+#pot-loader .lt{font:900 13px/1 'Archivo',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;fill:#1F3A2B;opacity:0;animation:pl-fade 0.7s 2.1s forwards}
+#pot-loader .arc{fill:none;stroke:#CDDE68;stroke-width:7;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:pl-draw 2.24s 0.14s cubic-bezier(.6,0,.2,1) forwards}
+#pot-loader .seed{transform-box:fill-box;transform-origin:center;animation:pl-drop 0.63s cubic-bezier(.5,0,1,1) forwards, pl-shrink 0.42s 0.77s forwards}
+#pot-loader .stem{fill:none;stroke:#7C5E43;stroke-width:6;stroke-linecap:round;stroke-dasharray:70;stroke-dashoffset:70;animation:pl-draw 0.77s 0.77s ease-out forwards}
+#pot-loader .lf{transform-box:fill-box;transform:scale(0);animation:pl-pop 0.49s ease-out forwards}
 #pot-loader .lf1{transform-origin:100% 100%;animation-delay:.85s}
 #pot-loader .lf2{transform-origin:0 100%;animation-delay:.95s}
-#pot-loader .crown{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);animation:pl-pop .5s 1.1s cubic-bezier(.3,1.5,.5,1) forwards}
+#pot-loader .crown{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0);animation:pl-pop 0.7s 1.54s cubic-bezier(.3,1.5,.5,1) forwards}
 @keyframes pl-draw{to{stroke-dashoffset:0}}
 @keyframes pl-fade{to{opacity:1}}
 @keyframes pl-pop{to{transform:scale(1)}}
@@ -330,7 +330,7 @@ dialog.lb::backdrop{background:rgba(10,20,14,.88)}
   <text class="lt" x="100" y="190" text-anchor="middle">Plant One Tree</text>
 </svg>
 <script>
-(function(){var el=document.getElementById('pot-loader'),t0=Date.now(),MIN=1700,MAX=3500,seen=false;
+(function(){var el=document.getElementById('pot-loader'),t0=Date.now(),MIN=3000,MAX=5000,seen=false;
 try{seen=sessionStorage.getItem('potLoaderSeen')==='1';sessionStorage.setItem('potLoaderSeen','1')}catch(e){}
 function hide(){if(el.classList.contains('done'))return;el.classList.add('done');setTimeout(function(){el.remove()},600)}
 if(seen){el.style.display='none';el.remove();return}
