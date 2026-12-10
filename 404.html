@@ -9,7 +9,7 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plant One Tree">
-<meta property="og:title" content="Page not found | Plant One Tree">
+<meta property="og:title" content="Plant One Tree | Page not found">
 <meta property="og:description" content="This page could not be found.">
 <meta property="og:url" content="https://plantonetree.eco/404.html">
 <meta property="og:image" content="https://plantonetree.eco/og-image.jpg">
@@ -31,6 +31,17 @@
 .cky-switch input[type=checkbox]:checked{background:#4E9440!important}
 #pot-loader{z-index:2147483646!important}
 </style>
+<!-- Google Analytics: loads only after the visitor accepts Analytics cookies in the CookieYes banner -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+(function(){var ID='G-NW6DCQVDQW',on=false;
+function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID)}
+function check(){try{var c=window.getCkyConsent&&getCkyConsent();if(c&&c.categories&&c.categories.analytics)load()}catch(e){}}
+document.addEventListener('cookieyes_banner_load',check);
+document.addEventListener('cookieyes_consent_update',function(e){var d=e.detail||{};if((d.accepted||[]).indexOf('analytics')>-1)load();else if((d.rejected||[]).indexOf('analytics')>-1)gtag('consent','update',{analytics_storage:'denied'})});
+})();
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://plantonetree.eco/"}, {"@type": "ListItem", "position": 2, "name": "Page not found", "item": "https://plantonetree.eco/404.html"}]}</script>
 <style>
 :root{--forest:#1F3A2B;--forest-2:#2A4D38;--leaf:#70B758;--leaf-d:#4E9440;--lime:#CDDE68;--lime-l:#EEF4C6;--bark:#7C5E43;--cream:#F7F5EC;--ink:#1C2620;--muted:#55625A;--line:#E2E4D6;--display:'Archivo',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}

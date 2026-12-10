@@ -31,6 +31,17 @@
 .cky-switch input[type=checkbox]:checked{background:#4E9440!important}
 #pot-loader{z-index:2147483646!important}
 </style>
+<!-- Google Analytics: loads only after the visitor accepts Analytics cookies in the CookieYes banner -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+(function(){var ID='G-NW6DCQVDQW',on=false;
+function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID)}
+function check(){try{var c=window.getCkyConsent&&getCkyConsent();if(c&&c.categories&&c.categories.analytics)load()}catch(e){}}
+document.addEventListener('cookieyes_banner_load',check);
+document.addEventListener('cookieyes_consent_update',function(e){var d=e.detail||{};if((d.accepted||[]).indexOf('analytics')>-1)load();else if((d.rejected||[]).indexOf('analytics')>-1)gtag('consent','update',{analytics_storage:'denied'})});
+})();
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://plantonetree.eco/"}, {"@type": "ListItem", "position": 2, "name": "Cookie policy", "item": "https://plantonetree.eco/cookie-policy/"}]}</script>
 <style>
 :root{--forest:#1F3A2B;--forest-2:#2A4D38;--leaf:#70B758;--leaf-d:#4E9440;--lime:#CDDE68;--lime-l:#EEF4C6;--bark:#7C5E43;--cream:#F7F5EC;--ink:#1C2620;--muted:#55625A;--line:#E2E4D6;--display:'Archivo',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
@@ -94,11 +105,13 @@ footer .linkbtn{color:#c9d6c3;font-weight:400;text-decoration:none}
 <h2 id="what">1. What cookies are</h2>
 <p>Cookies are small text files that a website saves in your browser. They help a website remember things, such as your choices, between visits.</p>
 <h2 id="use">2. Cookies we use</h2>
-<p>We keep cookies to a minimum. Our website has no advertising cookies, and no analytics or tracking cookies at present. Our fonts are served from our own website, so no font provider receives your visit.</p>
+<p>We keep cookies to a minimum. Our website has no advertising cookies. We use Google Analytics to understand how many people visit and which pages they find useful, but only if you accept Analytics cookies in our cookie banner. Our fonts are served from our own website, so no font provider receives your visit.</p>
 <table><thead><tr><th>Cookie</th><th>Provider</th><th>Purpose</th><th>Type</th><th>Duration</th></tr></thead><tbody>
 <tr><td>cookieyes-consent</td><td>CookieYes</td><td>Remembers your cookie choices so the banner is not shown on every page.</td><td>Necessary</td><td>1 year</td></tr>
+<tr><td>_ga</td><td>Google Analytics</td><td>Distinguishes visitors so we can count how many people use the website. Only set if you accept Analytics cookies.</td><td>Analytics</td><td>2 years</td></tr>
+<tr><td>_ga_NW6DCQVDQW</td><td>Google Analytics</td><td>Keeps track of your visit (session) for our visitor statistics. Only set if you accept Analytics cookies.</td><td>Analytics</td><td>2 years</td></tr>
 </tbody></table>
-<p>The cookie banner, provided by CookieYes, lists the cookies in use at any time. If we add other services in future, such as visitor statistics, we will list them here and in the banner, and they will only run if you accept them.</p>
+<p>The cookie banner, provided by CookieYes, lists the cookies in use. Google Analytics does not run until you accept Analytics cookies, and you can withdraw that choice at any time. Google Analytics reports to us in aggregate, such as page views, approximate country and device type; we do not use it to identify you or for advertising. If we add other services in future, we will list them here and in the banner.</p>
 <h2 id="third">3. Third-party links</h2>
 <p>Our website links to WhatsApp, Facebook and Instagram. We do not embed these services on our pages, so they do not set cookies through our website. If you follow a link to them, their own cookie and privacy policies apply.</p>
 <h2 id="manage">4. Managing your choices</h2>

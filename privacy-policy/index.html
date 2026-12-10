@@ -31,6 +31,17 @@
 .cky-switch input[type=checkbox]:checked{background:#4E9440!important}
 #pot-loader{z-index:2147483646!important}
 </style>
+<!-- Google Analytics: loads only after the visitor accepts Analytics cookies in the CookieYes banner -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+(function(){var ID='G-NW6DCQVDQW',on=false;
+function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID)}
+function check(){try{var c=window.getCkyConsent&&getCkyConsent();if(c&&c.categories&&c.categories.analytics)load()}catch(e){}}
+document.addEventListener('cookieyes_banner_load',check);
+document.addEventListener('cookieyes_consent_update',function(e){var d=e.detail||{};if((d.accepted||[]).indexOf('analytics')>-1)load();else if((d.rejected||[]).indexOf('analytics')>-1)gtag('consent','update',{analytics_storage:'denied'})});
+})();
+</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://plantonetree.eco/"}, {"@type": "ListItem", "position": 2, "name": "Privacy policy", "item": "https://plantonetree.eco/privacy-policy/"}]}</script>
 <style>
 :root{--forest:#1F3A2B;--forest-2:#2A4D38;--leaf:#70B758;--leaf-d:#4E9440;--lime:#CDDE68;--lime-l:#EEF4C6;--bark:#7C5E43;--cream:#F7F5EC;--ink:#1C2620;--muted:#55625A;--line:#E2E4D6;--display:'Archivo',system-ui,sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
@@ -104,15 +115,16 @@ footer .linkbtn{color:#c9d6c3;font-weight:400;text-decoration:none}
 <ul>
 <li><strong>Server logs.</strong> Our website is hosted by GitHub Pages. When you visit, GitHub’s servers may record technical information such as your IP address, browser type and the pages requested, for security and to keep the service running. We do not use this information to identify you.</li>
 <li><strong>Cookie consent.</strong> We use CookieYes to show our cookie banner and remember your choice. See our <a href="/cookie-policy/">Cookie policy</a>.</li>
+<li><strong>Visitor statistics (only with your consent).</strong> If you accept Analytics cookies, Google Analytics collects information about how you use the website, such as the pages you view, how long you stay, your approximate location (country or city), and your device and browser type. We use this in aggregate to improve the website. We have turned off Google’s optional data-sharing settings, and we do not use Analytics for advertising.</li>
 </ul>
-<p>Our website does not currently use advertising or analytics cookies, has no user accounts and does not take payments online.</p>
+<p>Our website does not use advertising cookies, has no user accounts and does not take payments online.</p>
 <h2 id="use">3. How we use your information</h2>
 <ul>
 <li>To reply to your messages and requests.</li>
 <li>To organise volunteering, school and community activities, and partnerships.</li>
 <li>To arrange donations and keep the records we need as a registered organisation.</li>
 <li>To report on our work to partners and the public, without sharing your personal details unless you have agreed.</li>
-<li>To keep our website secure and working properly.</li>
+<li>To keep our website secure and working properly, and, if you agree, to understand how the website is used so we can improve it.</li>
 </ul>
 <p>We use your information only for these purposes, with your consent, or where we need to meet a legal obligation. We do not sell or rent personal information, and we do not use it for unrelated marketing.</p>
 <h2 id="photos">4. Photos of people and learners</h2>
@@ -122,6 +134,7 @@ footer .linkbtn{color:#c9d6c3;font-weight:400;text-decoration:none}
 <table><thead><tr><th>Provider</th><th>What it does for us</th></tr></thead><tbody>
 <tr><td>GitHub (GitHub Pages)</td><td>Hosts this website.</td></tr>
 <tr><td>CookieYes</td><td>Shows the cookie banner and stores your cookie choices.</td></tr>
+<tr><td>Google Analytics</td><td>Visitor statistics, only if you accept Analytics cookies.</td></tr>
 <tr><td>Zoho Mail</td><td>Delivers and stores email sent to info@plantonetree.eco.</td></tr>
 <tr><td>Meta (WhatsApp, Facebook, Instagram)</td><td>Carries messages you send us on those services. Their own privacy policies apply.</td></tr>
 </tbody></table>
