@@ -778,7 +778,7 @@ watch(document);
 /* background video: starts after the page has loaded */
 const v=document.getElementById('hero-video');
 if(v&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
-  const start=()=>A('hero.mp4').then(u=>{v.src=u;v.addEventListener('canplay',()=>{v.classList.add('ready');v.play().catch(()=>{})},{once:true})});
+  const start=()=>A('hero.mp4').then(u=>{v.addEventListener('canplay',()=>{v.play().catch(()=>{})},{once:true});v.addEventListener('playing',()=>v.classList.add('ready'),{once:true});v.preload='auto';v.autoplay=true;v.src=u;v.load()});
   if(document.readyState==='complete')start();else addEventListener('load',start,{once:true});
 }
 }
