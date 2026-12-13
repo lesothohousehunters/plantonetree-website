@@ -162,7 +162,7 @@ blockquote.motto{margin:28px 0 0;padding:22px 26px;border-left:6px solid var(--l
 /* pillars */
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px}
 .section-head .lead{margin:0}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .pillar{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s, box-shadow .2s}
 .pillar:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,40,28,.1)}
 .pillar .art{height:190px}
@@ -200,7 +200,7 @@ blockquote.motto{margin:28px 0 0;padding:22px 26px;border-left:6px solid var(--l
 .sdg span{font-family:var(--display);font-weight:700;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.25}
 
 /* partners */
-.partners{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.partners{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .partner{border:1px solid var(--line);border-radius:14px;background:#fff;padding:22px 16px 18px;text-align:center;font-family:var(--display);font-weight:700;font-size:.9rem;color:var(--forest);display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px;min-height:190px;line-height:1.25}
 .partner img{height:88px;width:auto;max-width:100%;object-fit:contain}
 
@@ -530,7 +530,7 @@ setTimeout(hide,MAX);el.addEventListener('click',hide);})();
 <section id="work" class="cream">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="eyebrow">What we do</span><h2>Our three pillars</h2></div>
+      <div><span class="eyebrow">What we do</span><h2>Our four pillars</h2></div>
       <p class="lead">From digging the first pit to shaping national climate policy, our work puts young people at the centre of restoring Lesotho's ecosystems.</p>
     </div>
     <div class="pillars">
@@ -553,6 +553,13 @@ setTimeout(hide,MAX);el.addEventListener('click',hide);})();
         <div class="body">
           <h3>Partnerships</h3>
           <p>Working with government ministries, youth networks and development partners to grow restoration further than any one group could alone.</p>
+        </div>
+      </article>
+      <article class="pillar reveal">
+        <div class="media"><svg viewBox="0 0 400 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="190" fill="#E3EFDC"/><g fill="none" stroke="#4E9440" stroke-width="3" stroke-dasharray="6 6"><path d="M200 95 L110 55"/><path d="M200 95 L290 55"/><path d="M200 95 L110 140"/><path d="M200 95 L290 140"/></g><circle cx="200" cy="95" r="34" fill="#1F3A2B"/><text x="200" y="103" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="22" fill="#CDDE68">POT</text><circle cx="110" cy="55" r="20" fill="#CDDE68"/><circle cx="290" cy="55" r="20" fill="#7C5E43"/><circle cx="110" cy="140" r="20" fill="#70B758"/><circle cx="290" cy="140" r="20" fill="#CDDE68"/></svg><img src="/assets/pillar-policy.webp" loading="lazy" decoding="async" alt="Plant One Tree team at a boardroom meeting"></div>
+        <div class="body">
+          <h3>Policy influence &amp; advocacy</h3>
+          <p>Bringing young people's voices into climate decisions through national dialogues and consultations, and advocating for policies that protect Lesotho's land, trees and water.</p>
         </div>
       </article>
     </div>
@@ -644,6 +651,7 @@ setTimeout(hide,MAX);el.addEventListener('click',hide);})();
       <div class="partner"><img src="/assets/logo-eu.svg" loading="lazy" decoding="async" alt="Flag of the European Union"><span>European Union in Lesotho</span></div>
       <div class="partner"><img src="/assets/logo-unicef.webp" loading="lazy" decoding="async" alt="UNICEF"><span>UNICEF Lesotho</span></div>
       <div class="partner"><img src="/assets/logo-iom.webp" loading="lazy" decoding="async" alt="IOM, UN Migration"><span>IOM Lesotho</span></div>
+      <div class="partner"><img src="/assets/logo-kick4life.webp" loading="lazy" decoding="async" alt="Kick4Life Football Club"><span>Kick4Life</span></div>
     </div>
   </div>
 </section>
